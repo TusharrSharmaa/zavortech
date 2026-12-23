@@ -4,11 +4,11 @@ import { BOOKING_URL } from "@/lib";
 
 export const services = [
   { t: "Web Applications", d: "Dashboards, portals and SaaS products built on React and Next.js with clean, maintainable architecture.", featured: true },
-  { t: "Mobile Apps", d: "Cross-platform iOS and Android apps with a native feel and a shared codebase." },
+  { t: "Branding", d: "Logos, colour, typography and brand guidelines that keep your product and marketing consistent." },
   { t: "APIs & Integrations", d: "Backend services, third-party integrations and data pipelines that hold up under load." },
   { t: "AI Features", d: "Assistants, search, automation and document workflows, with guardrails and human review." },
-  { t: "Websites & E-commerce", d: "Marketing sites, landing pages and web stores that are fast and easy to manage." },
-  { t: "Cloud & DevOps", d: "CI/CD, infrastructure, monitoring and security hardening on AWS and modern platforms." },
+  { t: "SEO & Optimization", d: "Technical SEO, faster page loads and on-page improvements that help customers find you." },
+  { t: "UI/UX Design", d: "User flows, wireframes and polished interfaces, tested with real users before we build." },
 ];
 
 export default function Services({ limit }: { limit?: number }) {
