@@ -6,13 +6,12 @@ import Section from "./Section";
 const team = [
   { name: "Tushar Sharma", photo: "/team/tushar-sharma.jpg", role: "Founder & Engineer", bio: "7 years of experience in development and migration on large-scale projects.", linkedin: "https://www.linkedin.com/in/tushar-sharma-67879720b/" },
   { name: "Chander Shekhar", photo: "/team/chander-shekhar.jpg", role: "Lead Developer", bio: "Leads development, from architecture and code reviews through to release.", linkedin: "https://www.linkedin.com/in/shekhar1078/" },
-  { name: "Balwinder Kumar", photo: "/team/balwinder-kumar.jpg", role: "Senior UI/UX Designer", bio: "Designs user flows, wireframes and interfaces that are clear and easy to use.", linkedin: "https://www.linkedin.com/in/balwinderuiux/" },
 ];
 
 export default function Team() {
   return (
     <Section id="team" center eyebrow="Who we are" title="Our team">
-      <div className="grid gap-6 md:grid-cols-3">
+      <div className="mx-auto grid max-w-3xl gap-6 md:grid-cols-2">
         {team.map((m) => (
           <div key={m.name} className="glass card-neon flex flex-col items-center rounded-2xl p-6 text-center">
             {existsSync(path.join(process.cwd(), "public", m.photo)) ? (
